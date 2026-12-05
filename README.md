@@ -46,7 +46,10 @@ In practice, a small residual voltage is observed at the null position due to ca
 4. Always start each set of readings from the null position.
 
 ## CIRCUIT DIAGRAM
-
+<img width="1517" height="1543" alt="image" src="https://github.com/user-attachments/assets/939f11d2-28c0-40b9-a55e-f35bc82b623b" />
+## Model graph
+<img width="980" height="1600" alt="image" src="https://github.com/user-attachments/assets/ed2e2dda-aa4a-4eea-9714-59d9429e06f1" />
+## Simulation
 <img width="784" height="469" alt="image" src="https://github.com/user-attachments/assets/39cc5c82-7ade-418d-8b03-6351d1b88e47" />
 <img width="1041" height="620" alt="image" src="https://github.com/user-attachments/assets/82354842-0ea2-45c4-9772-11b700176fbb" />
 
